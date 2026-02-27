@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import "../styles/List.scss"
+import "../styles/List.scss";
 import { useParams } from "react-router-dom";
 import { useSelector,useDispatch  } from "react-redux";
 import { setListings } from "../redux/state";

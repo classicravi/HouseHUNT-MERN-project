@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "../styles/ListingDetails.scss";
-import "react-date-range/dist/theme/default.css";
-import "react-date-range/dist/styles.css";
+import "react-date-range/dist/theme/default.scss";
+import "react-date-range/dist/styles.scss";
 import { facilities } from "../data";
 
 import { useNavigate, useParams } from "react-router-dom";
